@@ -1,4 +1,8 @@
 # Pricing
+
+$1500: AWS ROSA：4 vCPU/Year, on-demand
+
+
 **Compute node**: Instances (VMs or bare-metal hosts) where end-user application pods run.
 - Control plane nodes and infrastructure nodes that support the compute nodes do not need subscriptions, but may incur infrastructure costs.
 
