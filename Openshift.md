@@ -1,12 +1,16 @@
 # Pricing
-
+**Compute node**: Instances (VMs or bare-metal hosts) where end-user application pods run.
+- Control plane nodes and infrastructure nodes that support the compute nodes do not need subscriptions, but may incur infrastructure costs.
 
 ## [self-managed](https://www.redhat.com/en/resources/self-managed-openshift-subscription-guide)
 
-SKU unit: base for self-managed OpenShift subscriptions
+Subscription types: Qty unit
 - **Core-pair**: 2 physical cores or 4 vCPUs
+  - **not** applicable to OpenShift Virtualization Engine.
 - **Bare metal socket-pair**:
+  - only for x86 and ARM bare-metal physical nodes
   - It covers maximum of 128 cores
+  - It covers maximum of 2 sockets
   - > A minimum of 1 subscription is required per server
 
 software editions
