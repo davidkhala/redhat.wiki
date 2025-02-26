@@ -8,7 +8,7 @@ Subscription types: Qty unit
 - **Core-pair**: 2 physical cores or 4 vCPUs
   - **not** applicable to OpenShift Virtualization Engine.
 - **Bare metal socket-pair**:
-  - only for x86 and ARM bare-metal physical nodes
+  - only for x86 and ARM bare-metal physical nodes.No 3rd party hypervisor is allowed.
   - It covers maximum of 128 cores
   - It covers maximum of 2 sockets
   - > A minimum of 1 subscription is required per server
