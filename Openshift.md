@@ -1,5 +1,8 @@
 # Pricing
 
+
+## [self-managed](https://www.redhat.com/en/resources/self-managed-openshift-subscription-guide)
+
 SKUs
 - **Core-pair**: 2 physical cores or 4 vCPUs
 - **Bare metal socket-pair**:
