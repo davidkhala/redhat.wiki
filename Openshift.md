@@ -9,6 +9,14 @@ SKU unit: base for self-managed OpenShift subscriptions
   - It covers maximum of 128 cores
   - > A minimum of 1 subscription is required per server
 
+software editions
+- Red Hat OpenShift Kubernetes Engine
+- Red Hat OpenShift Container Platform
+- Red Hat OpenShift Platform Plus
+  - > available for x86-based clusters only.
+- Red Hat OpenShift Virtualization Engine
+  - A subset of OpenShift functionality, with only infrastructure services supported in containers
+  - no end-user application containers support
 
 # Benefits of OpenShift Local
 There are many features and benefits that come with using MicroShift with OpenShift Local, or CRC.
