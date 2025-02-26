@@ -3,11 +3,11 @@
 
 ## [self-managed](https://www.redhat.com/en/resources/self-managed-openshift-subscription-guide)
 
-SKUs
+SKU unit: base for self-managed OpenShift subscriptions
 - **Core-pair**: 2 physical cores or 4 vCPUs
 - **Bare metal socket-pair**:
-  - It covers up to 128 cores
-  -
+  - It covers maximum of 128 cores
+  - > A minimum of 1 subscription is required per server
 
 
 # Benefits of OpenShift Local
