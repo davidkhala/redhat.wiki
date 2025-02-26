@@ -12,6 +12,7 @@ Subscription types: Qty unit
   - It covers maximum of 128 cores
   - It covers maximum of 2 sockets
   - > A minimum of 1 subscription is required per server
+  - When using OpenShift Virtualization Engine, this *includes unlimited OpenShift containers on the bare-metal server and support for running those containers in OpenShift VMs*
 
 software editions
 - Red Hat OpenShift Kubernetes Engine
