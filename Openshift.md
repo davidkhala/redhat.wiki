@@ -1,3 +1,12 @@
+# Pricing
+
+SKUs
+- **Core-pair**: 2 physical cores or 4 vCPUs
+- **Bare metal socket-pair**:
+  - It covers up to 128 cores
+  -
+
+
 # Benefits of OpenShift Local
 There are many features and benefits that come with using MicroShift with OpenShift Local, or CRC.
 
