@@ -1,5 +1,7 @@
 # Pricing
 
+Quote in Hongkong：没有direct sale，所有都是经过dist购买的，即使是Matthew自己报价也是dist的价格
+
 $1500: AWS ROSA：4 vCPU/Year, on-demand
 
 
