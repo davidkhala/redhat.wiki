@@ -28,8 +28,10 @@ software editions
 - Red Hat OpenShift Virtualization Engine
   - A subset of OpenShift functionality, with only infrastructure services supported in containers
   - no end-user application containers support
+# Single Node OpenShift (SNO)
+https://docs.openshift.com/container-platform/latest/installing/installing_sno/install-sno-preparing-to-install-sno.html
 
-# Benefits of OpenShift Local
+# OpenShift Local
 There are many features and benefits that come with using MicroShift with OpenShift Local, or CRC.
 
 - CRC runs natively on Windows, MacOS, or Linux and configures a local VM using the native hypervisor of the operating system. Depending on the selected preset, OpenShift Local runs either Red Hat OpenShift on a larger VM or MicroShift on a smaller VM. 
