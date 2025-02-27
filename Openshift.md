@@ -29,7 +29,7 @@ software editions
   - A subset of OpenShift functionality, with only infrastructure services supported in containers
   - no end-user application containers support
 # Single Node OpenShift (SNO)
-https://docs.openshift.com/container-platform/latest/installing/installing_sno/install-sno-preparing-to-install-sno.html
+https://docs.redhat.com/en/documentation/openshift_container_platform/latest/html/installing_on_a_single_node/index
 
 # OpenShift Local
 There are many features and benefits that come with using MicroShift with OpenShift Local, or CRC.
