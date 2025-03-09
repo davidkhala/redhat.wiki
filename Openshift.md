@@ -2,8 +2,9 @@
 
 Quote in Hongkong：没有direct sale，所有都是经过dist购买的，即使是Matthew自己报价也是dist的价格
 
-$1500: AWS ROSA：4 vCPU/Year, on-demand
-
+- $1500: AWS ROSA：4 vCPU/Year, on-demand
+- HKD 22308: Container Platform, Premium. 4 vCPU/Year
+- HKD 15057: Container Platform, Standard. 4 vCPU/Year
 
 **Compute node**: Instances (VMs or bare-metal hosts) where end-user application pods run.
 - Control plane nodes and infrastructure nodes that support the compute nodes do not need subscriptions, but may incur infrastructure costs.
