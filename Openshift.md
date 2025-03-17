@@ -3,9 +3,10 @@
 Quote in Hongkong：没有direct sale，所有都是经过dist购买的，即使是Matthew自己报价也是dist的价格
 
 - [AWS ROSA](https://aws.amazon.com/rosa/pricing/)
-  - $1500, 4 vCPU/Year, on-demand
-  - $1000, 4 vCPU/Year, 1-year contract
-  - $667 , 4 vCPU/Year, 3-year contract
+  - Worker Node Fee: one of
+    - $1500, 4 vCPU/Year, on-demand
+    - $1000, 4 vCPU/Year, 1-year contract
+    - $667 , 4 vCPU/Year, 3-year contract
   - $0.25 per cluster/hour
 - HKD 22308: Container Platform, Premium. 4 vCPU/Year
 - HKD 15057: Container Platform, Standard. 4 vCPU/Year
