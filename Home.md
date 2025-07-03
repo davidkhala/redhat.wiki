@@ -3,3 +3,5 @@
 
 # History
 [品牌历史](https://www.redhat.com/zh/about/brand/standards/history)
+
+[Acquisition of Neural Magic](https://www.redhat.com/en/about/press-releases/red-hat-completes-acquisition-neural-magic-fuel-optimized-generative-ai-innovation-across-hybrid-cloud)
