@@ -7,3 +7,5 @@
   - runtime: Kogito 
   - java framework: Quarkus
 
+# IBM Business Automation Manager
+- formerly known as Red Hat Process Automation Manager Enterprise 
