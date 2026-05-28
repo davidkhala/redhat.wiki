@@ -1,5 +1,5 @@
 # IBM Business Automation Manager Open Edition (BAMOE)
-- formerly known as Red Hat Process Automation Manager
+- formerly known as Red Hat Process Automation Manager (RHPAM)
 - core components
   - BPMN2 流程引擎 (jBPM)
   - DMN 决策引擎 (Drools DMN)
@@ -8,4 +8,4 @@
   - java framework: Quarkus
 
 # IBM Business Automation Manager
-- formerly known as Red Hat Process Automation Manager Enterprise 
+- formerly known as Red Hat Process Automation Manager (RHPAM) Enterprise 
