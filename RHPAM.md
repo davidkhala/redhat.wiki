@@ -8,5 +8,9 @@
   - 规则引擎 (Drools)
   - runtime: Kogito 
   - java framework: Quarkus
+- Based on open standards
+  - [Business Process Model and Notation (BPMN)](https://www.omg.org/spec/BPMN/2.0/About-BPMN)
+  - [Decision Model and Notation (DMN)](https://www.omg.org/spec/DMN)
+  - [Drools Rule Language (DRL)](https://kie.apache.org/docs/10.1.x/drools/drools/KIE/index.html)
 # IBM Business Automation Manager
 - formerly known as Red Hat Process Automation Manager (RHPAM) Enterprise 
