@@ -12,5 +12,10 @@
   - [Business Process Model and Notation (BPMN)](https://www.omg.org/spec/BPMN/2.0/About-BPMN)
   - [Decision Model and Notation (DMN)](https://www.omg.org/spec/DMN)
   - [Drools Rule Language (DRL)](https://kie.apache.org/docs/10.1.x/drools/drools/KIE/index.html)
+- Decision Management
+  - Spreadsheet Decisions Tables (XLS or XLSX): Business rules that can be better expressed in tabular format. Usually based on a large number of inputs.
+  - Test Scenarios (SCESIM): Tabular-style unitary tests for Decisions and Rules, compatible with JUnit.
+
+
 # IBM Business Automation Manager
 - formerly known as Red Hat Process Automation Manager (RHPAM) Enterprise 
